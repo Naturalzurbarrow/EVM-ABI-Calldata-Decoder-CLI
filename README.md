@@ -23,4 +23,4 @@ A lightweight, powerful command-line utility designed for developers, security r
 Get the latest version of the binary for your operating system from the releases page:
 
 👉 **[Download from Releases](../../releases)**
-                            
+                             
